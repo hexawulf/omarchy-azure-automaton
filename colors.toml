@@ -1,0 +1,46 @@
+# Azure Automaton (天青機偶)
+# Airy sky-washed light-blue theme built around backgrounds/01-azure-automaton.jpeg:
+# summer cerulean skies, sunlit clouds, misty mountain peaks, meadow wildflowers,
+# terracotta cottage eaves, and a porcelain-and-azure automaton walking home.
+mode = "light"
+
+accent = "#1a6cb2"
+selection = "#c4dff5"
+selection_foreground = "#152b42"
+muted = "#4d6d8c"
+
+# Active border: crisp cerulean (#247BC4) gliding into summer sky blue (#64B5EC).
+# Inactive border: pale cloud-washed ice blue (#B8D6EE).
+hyprland_active_border = "rgba(247bc4ee) rgba(64b5ecee) 45deg"
+hyprland_inactive_border = "rgba(b8d6eecc)"
+
+background = "#f1f7fc"
+dark_background = "#e3eff9"
+darker_background = "#d2e5f5"
+lighter_background = "#f8fbfe"
+
+foreground = "#183049"
+dark_foreground = "#4d6d8c"
+light_foreground = "#355473"
+bright_foreground = "#0f2236"
+
+red = "#b84037"
+yellow = "#8c630c"
+orange = "#a9501d"
+green = "#287742"
+cyan = "#137583"
+blue = "#1a6cb2"
+magenta = "#6c51a6"
+brown = "#755338"
+
+bright_red = "#ca5046"
+bright_yellow = "#9f7213"
+bright_green = "#33894e"
+bright_cyan = "#1b8997"
+bright_blue = "#2781ca"
+bright_magenta = "#7e62ba"
+
+# Signature azure mark for Omarchy app icons and boot splash.
+icon_mark = "#1a6cb2"
+splash_accent = "#247bc4"
+splash_foreground = "#183049"

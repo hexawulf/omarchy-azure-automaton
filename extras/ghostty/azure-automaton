@@ -1,0 +1,41 @@
+# Azure Automaton (天青機偶) — Standalone Light-Blue Theme for Ghostty
+# Sunlit cerulean sky, airy blue-white paper, deep cobalt-slate ink,
+# meadow emerald, alpine turquoise, buttercup ochre, and terracotta clay.
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/azure-automaton ~/.config/ghostty/themes/azure-automaton
+#
+# Activate in ~/.config/ghostty/config:
+#   theme = azure-automaton
+
+background = #F1F7FC
+foreground = #183049
+
+cursor-color = #1A6CB2
+cursor-text = #F8FBFE
+
+selection-background = #C4DFF5
+selection-foreground = #152B42
+
+split-divider-color = #B8D6EE
+
+# Normal colors (0-7: WCAG AA+ contrast on #F1F7FC)
+palette = 0=#183049
+palette = 1=#B84037
+palette = 2=#287742
+palette = 3=#8C630C
+palette = 4=#1A6CB2
+palette = 5=#6C51A6
+palette = 6=#137583
+palette = 7=#DCEBF7
+
+# Bright colors (8-15)
+palette = 8=#4D6D8C
+palette = 9=#CA5046
+palette = 10=#33894E
+palette = 11=#9F7213
+palette = 12=#2781CA
+palette = 13=#7E62BA
+palette = 14=#1B8997
+palette = 15=#F8FBFE
