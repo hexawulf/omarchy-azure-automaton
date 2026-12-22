@@ -94,6 +94,7 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `light.mode`: Empty light-mode marker file for compatibility across Omarchy versions.
 - `backgrounds/01-azure-automaton.jpeg`: Full-resolution `2688x1512` watercolor artwork.
 - `extras/ghostty/azure-automaton`: Standalone drop-in Ghostty light-blue theme with all 16 ANSI colors, cursor, selection, and split divider colors.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `extras/zoom-on-load/`: Reproducible FFmpeg generator (`render-zoom-intro.sh`), non-blocking Wayland playback script (`play-zoom-on-load.sh`), and opt-in Omarchy hook installer (`install-hook.sh`).
 - `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding view, tiled Hyprland layout with Omarchy menu, palette card, and looping WebP zoom preview.
 
@@ -178,6 +179,35 @@ Or render directly into Omarchy's native `backgrounds/intros/` folder so `owe` p
 ```
 
 To remove the hook and cached video later, run `install-hook.sh --uninstall`.
+
+### 4. Optional Fastfetch theme
+
+[`extras/fastfetch/`](extras/fastfetch) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the porcelain automaton on the stone path, the cottage with the red roof, and the blue mountains. The text colors come from the Ghostty theme in this repository.
+
+![Azure Automaton Fastfetch theme in Ghostty](screenshots/fastfetch.png)
+
+An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-azure-automaton.git
+mkdir -p ~/.config/fastfetch/themes/azure-automaton
+cp omarchy-azure-automaton/extras/fastfetch/{config.jsonc,logo.txt} ~/.config/fastfetch/themes/azure-automaton/
+```
+
+Show it once without changing your setup:
+
+```bash
+fastfetch -c ~/.config/fastfetch/themes/azure-automaton/config.jsonc
+```
+
+To make it the default, save a copy of your current config and link the new one:
+
+```bash
+[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
+ln -s ~/.config/fastfetch/themes/azure-automaton/config.jsonc ~/.config/fastfetch/config.jsonc
+```
+
+If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds these files and switches to them when you select the theme.
 
 ## Credits and license
 
