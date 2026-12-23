@@ -4,6 +4,8 @@
 
 A light-blue watercolor theme for [Omarchy Linux](https://omarchy.org/) 4.6 and [Ghostty](https://ghostty.org/), built for clear daytime reading.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/azure-automaton)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-1A6CB2?style=flat-square&labelColor=E3EFF9)](https://omarchy.org/)
 [![Light Theme](https://img.shields.io/badge/Mode-Light%20Blue-2781CA?style=flat-square&labelColor=E3EFF9)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Standalone%20Theme-137583?style=flat-square&labelColor=E3EFF9)](#2-standalone-ghostty-theme)
