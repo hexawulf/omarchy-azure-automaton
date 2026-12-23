@@ -7,7 +7,7 @@ A light-blue watercolor theme for [Omarchy Linux](https://omarchy.org/) 4.6 and 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-1A6CB2?style=flat-square&labelColor=E3EFF9)](https://omarchy.org/)
 [![Light Theme](https://img.shields.io/badge/Mode-Light%20Blue-2781CA?style=flat-square&labelColor=E3EFF9)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Standalone%20Theme-137583?style=flat-square&labelColor=E3EFF9)](#2-standalone-ghostty-theme)
-[![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-287742?style=flat-square&labelColor=E3EFF9)](#3-optional-ffmpeg-zoom-in-effect-on-load)
+[![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-287742?style=flat-square&labelColor=E3EFF9)](#3-zoom-intro)
 [![MIT License](https://img.shields.io/badge/License-MIT-6C51A6?style=flat-square&labelColor=E3EFF9)](LICENSE)
 
 </div>
@@ -30,7 +30,7 @@ By late morning she walks back with a small bundle of herbs and waters the pink 
 
 ### Zoom-in load effect
 
-Run the included FFmpeg script to render a 3-second, 60 fps ease-out zoom intro from the wallpaper. The clip eases gently to the exact 1.00x static wallpaper frame so the handoff stays clean with no jump.
+The theme includes a 5-second, 60 fps zoom intro. It starts slightly closer and eases out to the full wallpaper. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
 
 ![Zoom-in load effect preview](screenshots/zoom-preview.webp)
 
@@ -93,6 +93,7 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `chromium.theme`: Frosted sky-blue window frame tint (`227,239,249`) for Chromium.
 - `light.mode`: Empty light-mode marker file for compatibility across Omarchy versions.
 - `backgrounds/01-azure-automaton.jpeg`: Full-resolution `2688x1512` watercolor artwork.
+- `backgrounds/intros/01-azure-automaton.mp4`: 5-second zoom intro (2560x1440, 60 fps, H.264).
 - `extras/ghostty/azure-automaton`: Standalone drop-in Ghostty light-blue theme with all 16 ANSI colors, cursor, selection, and split divider colors.
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `extras/zoom-on-load/`: Reproducible FFmpeg generator (`render-zoom-intro.sh`), non-blocking Wayland playback script (`play-zoom-on-load.sh`), and opt-in Omarchy hook installer (`install-hook.sh`).
@@ -139,46 +140,17 @@ theme = azure-automaton
 
 3. Reload open Ghostty windows with `Ctrl + Shift + ,` or `omarchy-restart-terminal`.
 
-### 3. Optional FFmpeg zoom-in effect on load
+### 3. Zoom intro
 
-The repository keeps raw video files out of Git. Render the 60 fps intro locally from `backgrounds/01-azure-automaton.jpeg` with FFmpeg.
+You do not need to install anything. Omarchy plays `backgrounds/intros/01-azure-automaton.mp4` at login and when you select the theme.
 
-Dependencies: `ffmpeg` (required to render), plus either Omarchy's built-in `owe` wallpaper engine or `mpvpaper` for playback.
-
-1. Preview the command with a dry run:
+The video is 2560x1440. To make another size, install the theme from this repository and render it with `ffmpeg`. This example replaces the video with a 4K version:
 
 ```bash
-~/.config/omarchy/themes/azure-automaton/extras/zoom-on-load/render-zoom-intro.sh --dry-run
+~/.config/omarchy/themes/azure-automaton/extras/zoom-on-load/install-hook.sh --mode native --res 3840x2160
 ```
 
-2. Render a 1080p or 1440p clip on demand:
-
-```bash
-~/.config/omarchy/themes/azure-automaton/extras/zoom-on-load/render-zoom-intro.sh \
-  --res 2560x1440 --fps 60 --duration 3.0 --zoom 1.08
-```
-
-Pass `--direction in` if you prefer a gentle push-in (`1.00x` to `1.08x`). The default `--direction settle` eases out from `1.08x` to `1.00x` so the last frame matches the static wallpaper.
-
-3. Install the on-load effect as an Omarchy `theme-set.d` hook:
-
-```bash
-~/.config/omarchy/themes/azure-automaton/extras/zoom-on-load/install-hook.sh
-```
-
-Or render directly into Omarchy's native `backgrounds/intros/` folder so `owe` plays it at login and on theme switches:
-
-```bash
-~/.config/omarchy/themes/azure-automaton/extras/zoom-on-load/install-hook.sh --mode native --res 2560x1440
-```
-
-4. Test playback directly at any time:
-
-```bash
-~/.config/omarchy/themes/azure-automaton/extras/zoom-on-load/play-zoom-on-load.sh
-```
-
-To remove the hook and cached video later, run `install-hook.sh --uninstall`.
+To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 
 ### 4. Optional Fastfetch theme
 
