@@ -96,7 +96,6 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `backgrounds/intros/01-azure-automaton.mp4`: 5-second zoom intro (2560x1440, 60 fps, H.264).
 - `extras/ghostty/azure-automaton`: Standalone drop-in Ghostty light-blue theme with all 16 ANSI colors, cursor, selection, and split divider colors.
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
-- `extras/zoom-on-load/`: Reproducible FFmpeg generator (`render-zoom-intro.sh`), non-blocking Wayland playback script (`play-zoom-on-load.sh`), and opt-in Omarchy hook installer (`install-hook.sh`).
 - `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding view, tiled Hyprland layout with Omarchy menu, palette card, and looping WebP zoom preview.
 
 ## Installation
@@ -144,10 +143,12 @@ theme = azure-automaton
 
 You do not need to install anything. Omarchy plays `backgrounds/intros/01-azure-automaton.mp4` at login and when you select the theme.
 
-The video is 2560x1440. To make another size, install the theme from this repository and render it with `ffmpeg`. This example replaces the video with a 4K version:
+The video is 2560x1440. To make another size, use `render-intro.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). It needs `ffmpeg`. This example replaces the video with a 4K version:
 
 ```bash
-~/.config/omarchy/themes/azure-automaton/extras/zoom-on-load/install-hook.sh --mode native --res 3840x2160
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./render-intro.sh azure-automaton --res 3840x2160
 ```
 
 To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
@@ -158,28 +159,16 @@ To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 
 ![Azure Automaton Fastfetch theme in Ghostty](screenshots/fastfetch.png)
 
-An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
+The [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) repository has an installer. It adds this layout and an Omarchy hook. Fastfetch then uses the layout while the theme is active and returns to your own layout with other themes. It keeps a copy of your current config as `default.jsonc`.
 
 ```bash
-git clone https://github.com/hexawulf/omarchy-azure-automaton.git
-mkdir -p ~/.config/fastfetch/themes/azure-automaton
-cp omarchy-azure-automaton/extras/fastfetch/{config.jsonc,logo.txt} ~/.config/fastfetch/themes/azure-automaton/
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./fastfetch-theme.sh install azure-automaton --dry-run
+./fastfetch-theme.sh install azure-automaton
 ```
 
-Show it once without changing your setup:
-
-```bash
-fastfetch -c ~/.config/fastfetch/themes/azure-automaton/config.jsonc
-```
-
-To make it the default, save a copy of your current config and link the new one:
-
-```bash
-[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
-ln -s ~/.config/fastfetch/themes/azure-automaton/config.jsonc ~/.config/fastfetch/config.jsonc
-```
-
-If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds these files and switches to them when you select the theme.
+Run `./fastfetch-theme.sh uninstall azure-automaton` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
 
 ## Credits and license
 

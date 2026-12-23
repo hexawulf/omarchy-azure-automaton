@@ -1,5 +1,4 @@
 .DS_Store
 *.bak
 *.tmp
-extras/zoom-on-load/*.mp4
-extras/zoom-on-load/*.webm
+extras/**/*.mp4
