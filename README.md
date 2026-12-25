@@ -97,7 +97,7 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `backgrounds/01-azure-automaton.jpeg`: Full-resolution `2688x1512` watercolor artwork.
 - `backgrounds/intros/01-azure-automaton.mp4`: 5-second zoom intro (2560x1440, 60 fps, H.264).
 - `extras/ghostty/azure-automaton`: Standalone drop-in Ghostty light-blue theme with all 16 ANSI colors, cursor, selection, and split divider colors.
-- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme, and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding view, tiled Hyprland layout with Omarchy menu, palette card, and looping WebP zoom preview.
 
 ## Installation
@@ -171,6 +171,18 @@ cd omarchy-theme-extras
 ```
 
 Run `./fastfetch-theme.sh uninstall azure-automaton` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
+
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Azure Automaton compact Fastfetch layout](screenshots/fastfetch-compact.png)
+
+```bash
+./fastfetch-theme.sh install azure-automaton --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
 
 ## Credits and license
 
