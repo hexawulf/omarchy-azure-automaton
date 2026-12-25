@@ -1,5 +1,5 @@
 # Azure Automaton (天青機偶) — Standalone Light-Blue Theme for Ghostty
-# Sunlit cerulean sky, airy blue-white paper, deep cobalt-slate ink,
+# Sunlit cerulean sky, calm blue-white paper (#EAF2FA), deep cobalt-slate ink,
 # meadow emerald, alpine turquoise, buttercup ochre, and terracotta clay.
 #
 # Install:
@@ -9,33 +9,33 @@
 # Activate in ~/.config/ghostty/config:
 #   theme = azure-automaton
 
-background = #F1F7FC
-foreground = #183049
+background = #EAF2FA
+foreground = #172E47
 
-cursor-color = #1A6CB2
-cursor-text = #F8FBFE
+cursor-color = #1864AB
+cursor-text = #F4F9FD
 
-selection-background = #C4DFF5
-selection-foreground = #152B42
+selection-background = #BEDBF2
+selection-foreground = #112438
 
 split-divider-color = #B8D6EE
 
-# Normal colors (0-7: WCAG AA+ contrast on #F1F7FC)
-palette = 0=#183049
-palette = 1=#B84037
-palette = 2=#287742
-palette = 3=#8C630C
-palette = 4=#1A6CB2
-palette = 5=#6C51A6
-palette = 6=#137583
-palette = 7=#DCEBF7
+# Normal colors (0-7: WCAG AA+ >= 5.35:1 contrast on #EAF2FA)
+palette = 0=#172E47
+palette = 1=#B03931
+palette = 2=#256E3D
+palette = 3=#825B0A
+palette = 4=#1864AB
+palette = 5=#664AA0
+palette = 6=#0E6C78
+palette = 7=#DCEAF7
 
 # Bright colors (8-15)
-palette = 8=#4D6D8C
-palette = 9=#CA5046
-palette = 10=#33894E
-palette = 11=#9F7213
-palette = 12=#2781CA
-palette = 13=#7E62BA
-palette = 14=#1B8997
-palette = 15=#F8FBFE
+palette = 8=#456482
+palette = 9=#C44940
+palette = 10=#32854D
+palette = 11=#996C12
+palette = 12=#2477C4
+palette = 13=#7A5DB5
+palette = 14=#17828F
+palette = 15=#F4F9FD

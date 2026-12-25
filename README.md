@@ -42,48 +42,48 @@ The theme includes a 5-second, 60 fps zoom intro. It starts slightly closer and 
 
 ## Color palette
 
-Every tone comes directly from the watercolor pigments in `backgrounds/01-azure-automaton.jpeg`. Body text (`#183049`) hits 12.49:1 WCAG 2.1 contrast on the `#F1F7FC` canvas. All normal ANSI colors and UI labels pass 4.5:1 AA contrast on both the canvas and the `#E3EFF9` frosted bar.
+Every tone comes directly from the watercolor pigments in `backgrounds/01-azure-automaton.jpeg`. Body text (`#172E47`) hits 12.24:1 WCAG 2.1 AAA contrast on the `#EAF2FA` calm sky-washed canvas. All normal ANSI colors clear 5.35:1 on the canvas and 4.94:1 on the `#DCEAF7` frosted bar.
 
 ### Surfaces, ink, and borders
 
-| Token | Role | Hex | OKLCH | Contrast on `#F1F7FC` | Painting source |
+| Token | Role | Hex | OKLCH | Contrast on `#EAF2FA` | Painting source |
 |---|---|---|---|---|---|
-| `background` | Primary canvas | `#F1F7FC` | `oklch(0.973 0.0093 242.8)` | 1.00:1 | Sky-washed watercolor paper |
-| `lighter_background` | Tooltips and cards | `#F8FBFE` | `oklch(0.987 0.0051 247.9)` | 1.04:1 | Sunlit cumulus cloud edge |
-| `dark_background` | Frosted top bar (`0.86` alpha) | `#E3EFF9` | `oklch(0.946 0.0186 243.0)` | 1.08:1 | Pale ice horizon wash |
-| `darker_background` | Tracks and depressed surfaces | `#D2E5F5` | `oklch(0.913 0.0299 243.4)` | 1.20:1 | Shaded cloud underside |
-| `selection` | Active selection wash | `#C4DFF5` | `oklch(0.891 0.0418 242.7)` | 1.28:1 | Soft daytime sky reflection |
-| `selection_foreground` | Selected text | `#152B42` | `oklch(0.283 0.0511 251.0)` | 13.36:1 | Deep indigo shadow |
-| `foreground` | Primary text | `#183049` | `oklch(0.303 0.0546 250.9)` | 12.49:1 | Dark cobalt-slate ink |
-| `bright_foreground` | Bold ink and emphasis | `#0F2236` | `oklch(0.247 0.0458 251.3)` | 14.93:1 | Deep mountain pine ink |
-| `light_foreground` | Secondary text | `#355473` | `oklch(0.436 0.0634 249.5)` | 7.29:1 | Slate automaton joints |
-| `muted` | Comments and dimmed labels | `#4D6D8C` | `oklch(0.523 0.0617 248.3)` | 5.01:1 | Distant misty ridge |
-| `accent` / `icon_mark` | Active focus and app icons | `#1A6CB2` | `oklch(0.521 0.1333 249.7)` | 5.08:1 | Summer cerulean sky |
+| `background` | Primary canvas | `#EAF2FA` | `oklch(0.957 0.0137 248.0)` | 1.00:1 | Sky-washed watercolor paper |
+| `lighter_background` | Tooltips and cards | `#F4F9FD` | `oklch(0.979 0.0075 241.7)` | 1.07:1 | Sunlit cumulus cloud edge |
+| `dark_background` | Frosted top bar (`0.86` alpha) | `#DCEAF7` | `oklch(0.930 0.0232 246.0)` | 1.08:1 | Pale ice horizon wash |
+| `darker_background` | Tracks and depressed surfaces | `#C8DFF2` | `oklch(0.893 0.0359 243.0)` | 1.21:1 | Shaded cloud underside |
+| `selection` | Active selection wash | `#BEDBF2` | `oklch(0.878 0.0444 242.0)` | 1.27:1 | Soft daytime sky reflection |
+| `selection_foreground` | Selected text | `#112438` | `oklch(0.255 0.0455 251.1)` | 13.94:1 | Deep indigo shadow |
+| `foreground` | Primary text | `#172E47` | `oklch(0.296 0.0543 251.9)` | 12.24:1 | Dark cobalt-slate ink |
+| `bright_foreground` | Bold ink and emphasis | `#0F2236` | `oklch(0.247 0.0458 251.3)` | 14.27:1 | Deep mountain pine ink |
+| `light_foreground` | Secondary text | `#31506E` | `oklch(0.421 0.0624 248.7)` | 7.42:1 | Slate automaton joints |
+| `muted` | Comments and dimmed labels | `#456482` | `oklch(0.492 0.0605 248.3)` | 5.47:1 | Distant misty ridge |
+| `accent` / `icon_mark` | Active focus and app icons | `#1864AB` | `oklch(0.497 0.1334 251.6)` | 5.39:1 | Summer cerulean sky |
 | `hyprland_active_border` | Active window border | `#247BC4` to `#64B5EC` | `oklch(0.569 0.1381 248.8)` to `oklch(0.744 0.1127 240.3)` | border | Zenith sky gradient |
 | `hyprland_inactive_border` | Inactive window border | `#B8D6EE` | `oklch(0.862 0.0463 242.3)` | border | Cloud-washed powder blue |
 
 ### Semantic and ANSI 16 colors
 
-| Slot | Name | Hex | OKLCH | Contrast on `#F1F7FC` | Painting source |
+| Slot | Name | Hex | OKLCH | Contrast on `#EAF2FA` | Painting source |
 |---|---|---|---|---|---|
-| Black (`0`) | Cobalt ink | `#183049` | `oklch(0.303 0.0546 250.9)` | 12.49:1 | Deep slate shadow |
-| Bright Black (`8`) | Misty slate | `#4D6D8C` | `oklch(0.523 0.0617 248.3)` | 5.01:1 | Distant mountain haze |
-| Red (`1`) | Terracotta clay | `#B84037` | `oklch(0.539 0.1569 27.8)` | 5.08:1 | Cottage roof tiles |
-| Bright Red (`9`) | Bright roof clay | `#CA5046` | `oklch(0.591 0.1575 27.6)` | 4.10:1 | Sunlit terracotta eaves |
-| Green (`2`) | Meadow pine | `#287742` | `oklch(0.507 0.1132 151.0)` | 5.11:1 | Hillside grass and conifers |
-| Bright Green (`10`) | Fresh grass | `#33894E` | `oklch(0.563 0.1225 150.8)` | 4.03:1 | Sunlit meadow clover |
-| Yellow (`3`) | Buttercup ochre | `#8C630C` | `oklch(0.529 0.1061 79.1)` | 4.98:1 | Darkened buttercup petals |
-| Bright Yellow (`11`) | Sun ochre | `#9F7213` | `oklch(0.583 0.1153 79.6)` | 3.98:1 | Daisy centers |
-| Blue (`4`) | Summer cerulean | `#1A6CB2` | `oklch(0.521 0.1333 249.7)` | 5.08:1 | Overhead sky and enamel |
-| Bright Blue (`12`) | Bright sky | `#2781CA` | `oklch(0.587 0.1388 247.9)` | 3.83:1 | Cottage blue shutters |
-| Magenta (`5`) | Cornflower iris | `#6C51A6` | `oklch(0.503 0.1320 296.0)` | 5.78:1 | Mountain wildflowers |
-| Bright Magenta (`13`) | Alpine iris | `#7E62BA` | `oklch(0.563 0.1340 296.5)` | 4.48:1 | Sunlit wildflower spikes |
-| Cyan (`6`) | Alpine glacier | `#137583` | `oklch(0.517 0.0849 210.0)` | 4.99:1 | Blue-green distant peaks |
-| Bright Cyan (`14`) | Spring cyan | `#1B8997` | `oklch(0.579 0.0935 208.2)` | 3.83:1 | Valley mist |
-| White (`7`) | Cloud wash | `#DCEBF7` | `oklch(0.932 0.0229 241.9)` | 1.13:1 | Pale sky cloud |
-| Bright White (`15`) | Sunlit mist | `#F8FBFE` | `oklch(0.987 0.0051 247.9)` | 1.04:1 | Bright cloud highlight |
-| Orange | Sunlit clay | `#A9501D` | `oklch(0.535 0.1323 46.6)` | 5.05:1 | Warm terracotta ridge |
-| Brown | Stone and timber | `#755338` | `oklch(0.472 0.0607 59.1)` | 6.38:1 | Cottage beams and path edge |
+| Black (`0`) | Cobalt ink | `#172E47` | `oklch(0.296 0.0543 251.9)` | 12.24:1 | Deep slate shadow |
+| Bright Black (`8`) | Misty slate | `#456482` | `oklch(0.492 0.0605 248.3)` | 5.47:1 | Distant mountain haze |
+| Red (`1`) | Terracotta clay | `#B03931` | `oklch(0.517 0.1562 27.7)` | 5.35:1 | Cottage roof tiles |
+| Bright Red (`9`) | Bright roof clay | `#C44940` | `oklch(0.571 0.1593 27.4)` | 4.25:1 | Sunlit terracotta eaves |
+| Green (`2`) | Meadow pine | `#256E3D` | `oklch(0.480 0.1063 151.0)` | 5.50:1 | Hillside grass and conifers |
+| Bright Green (`10`) | Fresh grass | `#32854D` | `oklch(0.551 0.1181 151.2)` | 4.04:1 | Sunlit meadow clover |
+| Yellow (`3`) | Buttercup ochre | `#825B0A` | `oklch(0.500 0.1005 78.4)` | 5.39:1 | Darkened buttercup petals |
+| Bright Yellow (`11`) | Sun ochre | `#996C12` | `oklch(0.564 0.1118 78.2)` | 4.12:1 | Daisy centers |
+| Blue (`4`) | Summer cerulean | `#1864AB` | `oklch(0.497 0.1334 251.6)` | 5.39:1 | Overhead sky and enamel |
+| Bright Blue (`12`) | Bright sky | `#2477C4` | `oklch(0.560 0.1422 250.8)` | 4.12:1 | Cottage blue shutters |
+| Magenta (`5`) | Cornflower iris | `#664AA0` | `oklch(0.481 0.1344 296.0)` | 6.09:1 | Mountain wildflowers |
+| Bright Magenta (`13`) | Alpine iris | `#7A5DB5` | `oklch(0.548 0.1347 296.9)` | 4.58:1 | Sunlit wildflower spikes |
+| Cyan (`6`) | Alpine glacier | `#0E6C78` | `oklch(0.488 0.0806 208.7)` | 5.41:1 | Blue-green distant peaks |
+| Bright Cyan (`14`) | Spring cyan | `#17828F` | `oklch(0.557 0.0906 207.8)` | 4.02:1 | Valley mist |
+| White (`7`) | Cloud wash | `#DCEAF7` | `oklch(0.930 0.0232 246.0)` | 1.08:1 | Pale sky cloud |
+| Bright White (`15`) | Sunlit mist | `#F4F9FD` | `oklch(0.979 0.0075 241.7)` | 1.07:1 | Bright cloud highlight |
+| Orange | Sunlit clay | `#9E4919` | `oklch(0.507 0.1274 46.1)` | 5.43:1 | Warm terracotta ridge |
+| Brown | Stone and timber | `#6D4C33` | `oklch(0.446 0.0586 57.7)` | 6.80:1 | Cottage beams and path edge |
 
 ## What this theme ships
 
